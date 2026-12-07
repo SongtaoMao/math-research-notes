@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If these notes helped you, please mention this repository in your paper."
+title: "Math Research Notes"
+abstract: "Research notes on questions in theoretical computer science. Most of the proofs were generated with AI; each note states how AI was used and its verification status."
+type: software
+authors:
+  - family-names: Mao
+    given-names: Songtao
+    email: smao13@jhu.edu
+    affiliation: Johns Hopkins University
+license: CC-BY-4.0
+url: "https://songtaomao.github.io"
+keywords:
+  - average-case complexity
+  - pseudorandomness
+  - cryptography
+  - high-dimensional statistics
+  - theory of AI
+  - AI-assisted mathematics
