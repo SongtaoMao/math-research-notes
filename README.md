@@ -31,12 +31,12 @@ I believe some of these questions are ones that people in the field genuinely ca
 
 ## Index of notes
 
-| # | Title |
-|---|-------|
+| Date | Title | Proof |
+| --- | --- | --- |
+| December 6, 2026 | [Greedy Beats Low-Degree Polynomials at Finding Cliques in Random Graphs](Greedy%20Beats%20Low-Degree%20Polynomials%20at%20Finding%20Cliques%20in%20Random%20Graphs/main.pdf) | [Lean](Greedy%20Beats%20Low-Degree%20Polynomials%20at%20Finding%20Cliques%20in%20Random%20Graphs/lean) |
+| December 6, 2026 | [Coloring Is No Easier Than Clique for Low-Degree Refutation](Coloring%20Is%20No%20Easier%20Than%20Clique%20for%20Low-Degree%20Refutation/main.pdf) | [Lean](Coloring%20Is%20No%20Easier%20Than%20Clique%20for%20Low-Degree%20Refutation/lean) |
 
-*No notes have been posted yet. Each note will be listed here when it is added.*
-
-For each note's topic, status, date, main results and summary, see [`NOTES.md`](NOTES.md).
+[Read the abstracts](NOTES.md).
 
 ## Errata
 
